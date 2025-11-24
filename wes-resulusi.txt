@@ -1,3 +1,5 @@
 konsisten untuk belajar git hub 
 memehami fungi dan langkah langkah git 
+terbisakan menggunakan git 
+agar bbisa shariing ke rekan tim
 
